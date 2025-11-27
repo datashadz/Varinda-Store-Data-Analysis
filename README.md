@@ -1,89 +1,14 @@
-This project, "Vrinda Store Report 2022", focuses on analyzing yearly sales performance and customer patterns.
-Tasks performed during the project:
+Viranda-Store
+The project titled 'Vrinda Store Report 2022' aimed to help the store create an annual sales report , analyze customer behavior and boost customer sales . I performed various tasks such as data cleaning ,processing ,analysis ,visualization and report creation.
 
-✔ Data Cleaning
+The project also answered important questions such as :-
 
-✔ Data Processing
+How do sales and orders compare using a single chart ?
+Which month had the highest sales and orders?
+Who purchased more , men or women in 2022 ?
+What are different order statuses in 2022?
+Which are the top 5 states contributing to sales?
+What is the relation between age and gender based on the number of orders?
+📈 Based on the report insights ,here are the outcomes of the sales :- 1️⃣ Women are more likely to purchase (65%) than men. 2️⃣ Maharashtra , Karnataka and Uttar Pradesh were the top contributors to sales (35%). 3️⃣ The adult age group (30-49 yrs) made the most contributions(50%). 4️⃣ Amazon, Flipkart and Myntra channels were the top contributors(80%).
 
-✔ Exploratory Data Analysis
-
-✔ Visualization (Charts & Dashboards)
-
-✔ Final Report Creation
-
-The report was created using Excel, with an emphasis on actionable business insights.
-
-❓ Key Business Questions Answered
-
-This project provides insights related to:
-
-📊 How do Sales vs Orders compare in a single chart?
-
-🗓 Which month had the highest sales and orders?
-
-🧑‍🤝‍🧑 Who purchased more — men or women?
-
-📦 What are the different order statuses in 2022?
-
-🌍 Top 5 states contributing the most to sales
-
-👤 What is the relationship between Age Group & Gender based on order volume?
-
-📈 Key Insights & Outcomes
-
-Based on the analysis, here are the major findings:
-
-🔹 1. Women Purchased More
-
-65% of total orders were made by women, showing stronger purchasing behavior.
-
-🔹 2. Top 3 States Contributing to Sales
-
-These states contributed 35% of total revenue:
-
-Maharashtra
-
-Karnataka
-
-Uttar Pradesh
-
-🔹 3. Most Active Age Group
-
-Adults aged 30–49 years contributed 50% of all purchases.
-
-🔹 4. Top Sales Channels
-
-Over 80% sales came from:
-
-Amazon
-
-Flipkart
-
-Myntra
-
-📝 Final Business Recommendation
-
-To improve sales, Vrinda Store should:
-
-🎯 Target women aged 30–49 years
-🌍 Living in Maharashtra, Karnataka, and Uttar Pradesh
-💰 With offers, ads & coupons on Amazon, Flipkart, and Myntra
-
-This customer segment represents the highest purchasing group and offers the largest return on marketing investment.
-
-📦 Files Included
-File	Description
-Vrinda_Store_2022_Dashboard.xlsx	Final Excel dashboard
-Dataset.xlsx	Cleaned & processed data
-README.md	Project documentation
-
-If you want, I can also create:
-
-✅ A premium cover image for your GitHub project
-✅ A clean project banner
-✅ A download link section
-✅ A portfolio template for all your projects
-
-Just tell me — I’ll generate it.
-
-ChatGPT can make mistakes. C
+The final conclusion to improve store sales is to target women customers of age group (30-49 yrs) living in Maharashtra , Karnataka and Uttar Pradesh by showing ads/offers/coupons available on Amazon ,Flipkart and Myntra.
